@@ -42,8 +42,8 @@ export default function Studio() {
         </Reveal>
 
         <div className="flex flex-col gap-3">
-          <StudioCard label="TikTok" handle="@nes.web.studio" href={LINKS.tiktok} delay={0.1} />
-          <StudioCard label="Instagram" handle="@nes.web.studio" href={LINKS.instagram} delay={0.2} />
+          <StudioCard label="TikTok" handle="@nes.webstudio" href={LINKS.tiktok} delay={0.1} />
+          <StudioCard label="Instagram" handle="@nes.webstudio" href={LINKS.instagram} delay={0.2} />
         </div>
       </div>
     </section>

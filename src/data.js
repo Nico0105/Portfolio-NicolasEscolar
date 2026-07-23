@@ -1,7 +1,7 @@
 export const LINKS = {
   github: "https://github.com/Nico0105",
-  tiktok: "https://www.tiktok.com/@nes.web.studio",
-  instagram: "https://www.instagram.com/nes.web.studio",
+  tiktok: "https://www.tiktok.com/@nes.webstudio",
+  instagram: "https://www.instagram.com/nes.webstudio",
   email: "mailto:Nicolas.escolar@hotmail.com",
   whatsapp: "https://wa.me/5491153278545",
 };
