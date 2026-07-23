@@ -1,8 +1,4 @@
-// ==========================================================
-// Nicolás Escolar — Portfolio
-// ==========================================================
-
-// ---------- Traducciones ----------
+import { createContext, useContext, useEffect, useState } from "react";
 
 const translations = {
   es: {
@@ -11,8 +7,8 @@ const translations = {
     "nav.contact": "Contacto",
 
     "hero.status": "Disponible para proyectos",
-    "hero.role1": "Desarrollador",
-    "hero.role2": "Full Stack.",
+    "hero.line1": "Desarrollador",
+    "hero.line2": "Full Stack.",
     "hero.lead":
       "Diseño y desarrollo webs y sistemas a medida — de la idea a producción. Freelance desde Buenos Aires, Argentina, para clientes de todo el mundo.",
     "hero.ctaProjects": "Ver proyectos",
@@ -41,6 +37,7 @@ const translations = {
     "about.f1k": "Formación",
     "about.f1v": "Analista de Sistemas · último año",
     "about.f2k": "Promedio académico",
+    "about.f2v": "8,80 / 10",
     "about.f3k": "Base",
     "about.f3v": "Buenos Aires, Argentina",
 
@@ -58,8 +55,8 @@ const translations = {
     "nav.contact": "Contact",
 
     "hero.status": "Available for projects",
-    "hero.role1": "Full Stack",
-    "hero.role2": "Developer.",
+    "hero.line1": "Full Stack",
+    "hero.line2": "Developer.",
     "hero.lead":
       "I design and build custom websites and systems — from idea to production. Freelance from Buenos Aires, Argentina, for clients worldwide.",
     "hero.ctaProjects": "View projects",
@@ -88,6 +85,7 @@ const translations = {
     "about.f1k": "Education",
     "about.f1v": "Systems Analysis · final year",
     "about.f2k": "Academic average",
+    "about.f2v": "8.80 / 10",
     "about.f3k": "Based in",
     "about.f3v": "Buenos Aires, Argentina",
 
@@ -100,57 +98,26 @@ const translations = {
   },
 };
 
-// ---------- Cambio de idioma ----------
+const LangContext = createContext(null);
 
-const langToggle = document.getElementById("lang-toggle");
-let lang = localStorage.getItem("lang") || "es";
+export function LangProvider({ children }) {
+  const [lang, setLang] = useState(() => localStorage.getItem("lang") || "es");
 
-function applyLang(next) {
-  lang = next;
-  localStorage.setItem("lang", lang);
-  document.documentElement.lang = lang;
-  langToggle.textContent = lang === "es" ? "EN" : "ES";
+  useEffect(() => {
+    localStorage.setItem("lang", lang);
+    document.documentElement.lang = lang;
+  }, [lang]);
 
-  const dict = translations[lang];
-  document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const key = el.getAttribute("data-i18n");
-    if (dict[key]) el.textContent = dict[key];
-  });
+  const t = (key) => translations[lang][key] ?? key;
+  const toggle = () => setLang((l) => (l === "es" ? "en" : "es"));
+
+  return (
+    <LangContext.Provider value={{ lang, t, toggle }}>
+      {children}
+    </LangContext.Provider>
+  );
 }
 
-langToggle.addEventListener("click", () => {
-  applyLang(lang === "es" ? "en" : "es");
-});
-
-if (lang !== "es") applyLang(lang);
-
-// ---------- Header con borde al scrollear ----------
-
-const header = document.getElementById("site-header");
-
-function onScroll() {
-  header.classList.toggle("scrolled", window.scrollY > 8);
+export function useLang() {
+  return useContext(LangContext);
 }
-
-window.addEventListener("scroll", onScroll, { passive: true });
-onScroll();
-
-// ---------- Aparición al hacer scroll ----------
-
-const observer = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  },
-  { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-);
-
-document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
-
-// ---------- Año actual ----------
-
-document.getElementById("year").textContent = new Date().getFullYear();

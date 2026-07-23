@@ -2,21 +2,26 @@
 
 Portfolio personal. Desarrollador Full Stack freelance en Buenos Aires, Argentina.
 
-Sitio estático — HTML, CSS y JavaScript puro, sin dependencias ni build. Listo para deployar en Vercel, Netlify o GitHub Pages.
+## Stack
 
-## Estructura
+- [React](https://react.dev/) + [Vite](https://vite.dev/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [Motion](https://motion.dev/) (framer-motion) para animaciones
+- [Lucide](https://lucide.dev/) para iconos
+- Traducciones ES/EN propias, sin dependencias extra
 
-- `index.html` — contenido y estructura
-- `styles.css` — estilos
-- `script.js` — traducciones ES/EN, animaciones de scroll y header
-
-## Desarrollo local
-
-Abrir `index.html` en el navegador, o servirlo con cualquier servidor estático:
+## Desarrollo
 
 ```bash
-npx serve .
+npm install
+npm run dev      # servidor de desarrollo
+npm run build    # build de producción en dist/
+npm run preview  # previsualizar el build
 ```
+
+## Deploy
+
+Listo para Vercel o Netlify: framework Vite, build `npm run build`, output `dist/`.
 
 ## Contacto
 
