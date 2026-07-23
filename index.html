@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nicolás Escolar — Desarrollador Full Stack</title>
+  <meta name="description" content="Nicolás Escolar. Desarrollador Full Stack freelance en Buenos Aires, Argentina. Diseño y desarrollo de webs y sistemas a medida, de la idea a producción." />
+  <meta name="theme-color" content="#0a0a0b" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nicolás Escolar — Desarrollador Full Stack" />
+  <meta property="og:description" content="Desarrollo webs y sistemas a medida, de la idea a producción. Freelance desde Buenos Aires, Argentina." />
+  <meta property="og:locale" content="es_AR" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0b'/%3E%3Ctext x='32' y='43' font-family='Georgia, serif' font-size='34' fill='%23ededed' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Nicolás Escolar</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero container">
+      <p class="status reveal">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span data-i18n="hero.status">Disponible para proyectos</span>
+      </p>
+      <h1 class="hero-title reveal">
+        <span data-i18n="hero.role1">Desarrollador</span><br />
+        <span class="muted" data-i18n="hero.role2">Full Stack.</span>
+      </h1>
+      <p class="hero-lead reveal" data-i18n="hero.lead">
+        Diseño y desarrollo webs y sistemas a medida — de la idea a producción.
+        Freelance desde Buenos Aires, Argentina, para clientes de todo el mundo.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#proyectos" class="btn btn-primary" data-i18n="hero.ctaProjects">Ver proyectos</a>
+        <a href="#contacto" class="btn btn-ghost" data-i18n="hero.ctaContact">Contactarme</a>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section container" id="proyectos">
+      <div class="section-head reveal">
+        <span class="section-num">01</span>
+        <h2 class="section-title" data-i18n="projects.title">Proyectos seleccionados</h2>
+      </div>
+
+      <ul class="project-list">
+        <li class="project reveal">
+          <a class="project-link" href="https://abogados-escolar.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <div class="project-main">
+              <h3 class="project-name">
+                Abogados Escolar
+                <span class="badge-live" data-i18n="projects.live">En producción</span>
+              </h3>
+              <p class="project-desc" data-i18n="projects.p1">
+                Landing page para un estudio jurídico. Diseño sobrio, carga rápida y estructura orientada a conversión.
+              </p>
+            </div>
+            <div class="project-side">
+              <span class="project-tags">JavaScript · React</span>
+              <span class="project-year">2026</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+          <div class="project-alt">
+            <a href="https://github.com/Nico0105/Abogados_Escolar" target="_blank" rel="noopener noreferrer" data-i18n="projects.code">Código</a>
+          </div>
+        </li>
+
+        <li class="project reveal">
+          <a class="project-link" href="https://github.com/Nico0105/SSC-Sistema-de-Seguimiento-de-Cirugias" target="_blank" rel="noopener noreferrer">
+            <div class="project-main">
+              <h3 class="project-name">SSC · Seguimiento de Cirugías</h3>
+              <p class="project-desc" data-i18n="projects.p2">
+                Sistema integral para el seguimiento de cirugías especializadas en el ámbito privado.
+              </p>
+            </div>
+            <div class="project-side">
+              <span class="project-tags">TypeScript</span>
+              <span class="project-year">2026</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </li>
+
+        <li class="project reveal">
+          <a class="project-link" href="https://github.com/Nico0105/Ingenia-Print-Campus" target="_blank" rel="noopener noreferrer">
+            <div class="project-main">
+              <h3 class="project-name">Ingenia Print Campus</h3>
+              <p class="project-desc" data-i18n="projects.p3">
+                E-commerce de impresoras 3D con React en el frontend y Express en el backend.
+              </p>
+            </div>
+            <div class="project-side">
+              <span class="project-tags">React · Express</span>
+              <span class="project-year">2026</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </li>
+
+        <li class="project reveal">
+          <a class="project-link" href="https://github.com/Nico0105/SistemaGimnasios" target="_blank" rel="noopener noreferrer">
+            <div class="project-main">
+              <h3 class="project-name">Sistema Gimnasios</h3>
+              <p class="project-desc" data-i18n="projects.p4">
+                Plataforma online para gimnasios: administración de socios, empleados y facturación.
+              </p>
+            </div>
+            <div class="project-side">
+              <span class="project-tags">JavaScript · Node.js</span>
+              <span class="project-year">2026</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </li>
+
+        <li class="project reveal">
+          <a class="project-link" href="https://github.com/Nico0105/Scouter" target="_blank" rel="noopener noreferrer">
+            <div class="project-main">
+              <h3 class="project-name">Scouter</h3>
+              <p class="project-desc" data-i18n="projects.p5">
+                Aplicación web para scouts deportivos, enfocada en la evaluación de jugadores de rugby.
+              </p>
+            </div>
+            <div class="project-side">
+              <span class="project-tags">JavaScript</span>
+              <span class="project-year">2025</span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </div>
+          </a>
+        </li>
+      </ul>
+
+      <p class="section-foot reveal">
+        <a href="https://github.com/Nico0105" target="_blank" rel="noopener noreferrer" class="link-quiet">
+          <span data-i18n="projects.more">Ver todo en GitHub</span> ↗
+        </a>
+      </p>
+    </section>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section class="section container" id="sobre-mi">
+      <div class="section-head reveal">
+        <span class="section-num">02</span>
+        <h2 class="section-title" data-i18n="about.title">Sobre mí</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p data-i18n="about.p1">
+            Soy Nicolás Escolar, desarrollador Full Stack con foco en web. Construyo desde
+            e-commerce y sistemas de gestión hasta landings y aplicaciones completas, siempre
+            con atención al detalle y a la experiencia del usuario.
+          </p>
+          <p data-i18n="about.p2">
+            Curso el último año de Analista de Sistemas con promedio 8,80 y trabajo de forma
+            freelance desde Argentina. Me manejo con fluidez en todo el stack: frontend,
+            backend, bases de datos y despliegue.
+          </p>
+        </div>
+
+        <dl class="facts reveal">
+          <div class="fact">
+            <dt data-i18n="about.f1k">Formación</dt>
+            <dd data-i18n="about.f1v">Analista de Sistemas · último año</dd>
+          </div>
+          <div class="fact">
+            <dt data-i18n="about.f2k">Promedio académico</dt>
+            <dd>8,80 / 10</dd>
+          </div>
+          <div class="fact">
+            <dt data-i18n="about.f3k">Base</dt>
+            <dd data-i18n="about.f3v">Buenos Aires, Argentina</dd>
+          </div>
+        </dl>
+      </div>
+
+      <ul class="skills reveal" aria-label="Tecnologías">
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>Express</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>SQL</li>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Tailwind</li>
+      </ul>
+    </section>
+
+    <!-- ============ NES WEB STUDIO ============ -->
+    <section class="section container" id="studio">
+      <div class="section-head reveal">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Nes Web Studio</h2>
+      </div>
+
+      <div class="studio-grid">
+        <p class="studio-text reveal" data-i18n="studio.p1">
+          Además de mi trabajo freelance, llevo Nes Web Studio: contenido sobre diseño
+          y desarrollo web, procesos y proyectos reales.
+        </p>
+        <div class="studio-links reveal">
+          <a class="studio-card" href="https://www.tiktok.com/@nes.web.studio" target="_blank" rel="noopener noreferrer">
+            <span class="studio-card-label">TikTok</span>
+            <span class="studio-card-handle">@nes.web.studio ↗</span>
+          </a>
+          <a class="studio-card" href="https://www.instagram.com/nes.web.studio" target="_blank" rel="noopener noreferrer">
+            <span class="studio-card-label">Instagram</span>
+            <span class="studio-card-handle">@nes.web.studio ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section container" id="contacto">
+      <div class="section-head reveal">
+        <span class="section-num">04</span>
+        <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
+      </div>
+
+      <div class="contact reveal">
+        <h3 class="contact-big" data-i18n="contact.big">¿Tenés un proyecto en mente?</h3>
+        <p class="contact-sub" data-i18n="contact.sub">
+          Escribime y lo conversamos. Respondo por mail o WhatsApp.
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:Nicolas.escolar@hotmail.com">Nicolas.escolar@hotmail.com</a>
+          <a class="btn btn-ghost" href="https://wa.me/5491153278545" target="_blank" rel="noopener noreferrer">WhatsApp · +54 9 11 5327 8545</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Nicolás Escolar</p>
+      <nav class="footer-links" aria-label="Redes">
+        <a href="https://github.com/Nico0105" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.tiktok.com/@nes.web.studio" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://www.instagram.com/nes.web.studio" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="mailto:Nicolas.escolar@hotmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
